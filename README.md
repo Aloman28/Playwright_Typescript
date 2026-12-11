@@ -1,3 +1,5 @@
+![Playwright Tests](https://github.com/Aloman28/Playwright_Typescript/actions/workflows/playwright.yml/badge.svg)
+
 # Playwright + TypeScript: SauceDemo Login Tests
 
 Automated UI tests for [SauceDemo (Swag Labs)](https://www.saucedemo.com/), the practice web app from Sauce Labs. The tests use Playwright with TypeScript and the Page Object Model (POM).
